@@ -1,6 +1,6 @@
 # Preregistration — Study 4: participant-level cross-validation, stronger baselines and a revised flat-run rule
 
-**Status:** DRAFT. Not yet approved. `study4_cv.py run` refuses to start until the corresponding author has approved this file and frozen it with `python study4_cv.py freeze`, which writes its SHA-256 hash to `PREREG_study4_cv.sha256`. After freezing, the run refuses to start if this file changes.
+**Status:** APPROVED by the corresponding author on 13 December 2026, before any run of this experiment.
 
 **Date of draft:** 13 December 2026
 **Data set:** LifeSnaps v4 (public, CC BY 4.0), converted with `lifesnaps_to_blocktrain.py` (unchanged).
