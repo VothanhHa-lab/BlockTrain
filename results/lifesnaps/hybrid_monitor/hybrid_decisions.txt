@@ -1,0 +1,33 @@
+Bo du lieu: lifesnaps; seed co ket qua: [301, 302, 303, 304, 305]
+
+AUROC trung binh (cot = bo kiem tra):
+test      drift  floor   seen  spike  stuck
+detector                                   
+FLAT     0.4892 0.7100 0.4674 0.4755 0.7437
+HYBRID   0.7887 0.9052 0.9874 0.9568 0.8731
+RULES    0.5318 0.6852 0.5750 0.7267 0.7185
+det      0.8275 0.9220 0.9919 0.9700 0.7070
+
+CHI SO CHINH: AUROC trung binh 4 loi chua gap, theo seed:
+detector   FLAT  HYBRID  RULES    det
+seed                                 
+301      0.5943  0.8985 0.6592 0.8799
+302      0.6060  0.8722 0.6591 0.8509
+303      0.6100  0.8757 0.6715 0.8503
+304      0.5996  0.8754 0.6607 0.8435
+305      0.6132  0.8828 0.6773 0.8585
+
+QUYET DINH THEO QUY TAC DA DANG KY (mean>0 va 5/5 seed):
+ hypothesis     comparison  mean_diff  n_better  n  p_one_sided  passed
+         H3   HYBRID - det     0.0243         5  5       0.0312    True
+        H3b HYBRID - RULES     0.2154         5  5       0.0312    True
+H3c (stuck)   HYBRID - det     0.1661         5  5       0.0312    True
+phu (stuck)   FLAT - RULES     0.0252         5  5       0.0312    True
+phu (stuck)     FLAT - det     0.0368         5  5       0.0312    True
+
+H3  (HYBRID > det, chi so chinh): DAT
+H3b (HYBRID > RULES, chi so chinh): DAT
+H3c (HYBRID > det, loi ket): DAT
+H3d (loi da gap, HYBRID - det > -0.01): mean = -0.0045 -> DAT
+
+KET LUAN: HYBRID la phuong phap tot hon (H3 va H3b deu dat)

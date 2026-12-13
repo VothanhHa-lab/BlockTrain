@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+input/
+runs*/
+*.csv.gz
+.DS_Store
+AI_USE_LOG.md

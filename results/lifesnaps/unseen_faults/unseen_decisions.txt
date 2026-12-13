@@ -1,0 +1,48 @@
+Bo du lieu: lifesnaps; seed co ket qua: [201, 202, 203, 204, 205]
+
+AUROC trung binh (cot = bo kiem tra):
+test      drift  floor   seen  spike  stuck
+detector                                   
+FEAT_LR  0.5815 0.5894 0.6031 0.6848 0.4870
+IF       0.5860 0.6603 0.6037 0.7376 0.6454
+RULES    0.5325 0.6924 0.5753 0.7195 0.7236
+UE       0.8230 0.9164 0.9903 0.9682 0.7030
+UE_var   0.6350 0.6796 0.7157 0.8383 0.5538
+det      0.8247 0.9166 0.9905 0.9631 0.7041
+mc       0.8234 0.9170 0.9903 0.9650 0.7042
+uatt     0.8179 0.9169 0.9890 0.9411 0.6998
+
+CHI SO CHINH: AUROC trung binh 4 loi chua gap, theo seed:
+detector  FEAT_LR     IF  RULES     UE  UE_var    det     mc   uatt
+seed                                                               
+201        0.6133 0.6422 0.6590 0.8441  0.6982 0.8432 0.8430 0.8348
+202        0.5062 0.6724 0.6756 0.8623  0.6731 0.8579 0.8590 0.8509
+203        0.6351 0.6469 0.6615 0.8286  0.6382 0.8284 0.8302 0.8342
+204        0.6077 0.6531 0.6614 0.8557  0.6840 0.8561 0.8559 0.8333
+205        0.5662 0.6718 0.6774 0.8725  0.6897 0.8751 0.8738 0.8664
+
+Trung binh:
+detector
+UE        0.8526
+mc        0.8524
+det       0.8521
+uatt      0.8439
+UE_var    0.6766
+RULES     0.6670
+IF        0.6573
+FEAT_LR   0.5857
+dtype: float64
+
+QUYET DINH THEO QUY TAC DA DANG KY (mean>0 va 5/5 seed):
+hypothesis   comparison  mean_diff  n_better  n  p_one_sided  passed
+        H1     UE - det     0.0005         3  5       0.4062   False
+       H1b   UE - RULES     0.1856         5  5       0.0312    True
+       H1b      UE - IF     0.1953         5  5       0.0312    True
+       H1b UE - FEAT_LR     0.2669         5  5       0.0312    True
+        H2    uatt - mc    -0.0085         1  5       0.9688   False
+       phu      UE - mc     0.0002         2  5       0.5938   False
+       phu UE_var - det    -0.1755         0  5       1.0000   False
+
+H1 (UE > det): KHONG DAT
+H1b (UE > RULES, IF, FEAT-LR): DAT
+H2 (uatt khong hon mc): DUNG

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article and this archive."
+title: "BlockTrain: code, preregistrations and results for preregistered tests of data-quality monitors for wearable time series"
+authors:
+  - family-names: Vo
+    given-names: Thanh Ha
+    orcid: "https://orcid.org/0000-0003-4023-260X"
+    affiliation: "University of Transport and Communications, Hanoi, Vietnam"
+  - family-names: Vo
+    given-names: Quang Vinh
+    affiliation: "Electric Power University, Hanoi, Vietnam"
+  - family-names: Nguyen
+    given-names: Duy Trung
+    affiliation: "Electric Power University, Hanoi, Vietnam"
+version: "1.0.0"
+date-released: "2026-12-12"
+license: MIT

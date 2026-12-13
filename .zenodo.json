@@ -1,0 +1,36 @@
+{
+  "title": "BlockTrain: code, preregistrations and results for preregistered tests of data-quality monitors for wearable time series",
+  "upload_type": "software",
+  "description": "Code, preregistration (with SHA-256 hash) and per-seed result files for the manuscript 'A calibrated hybrid of deep learning and a flat-run rule for detecting unseen sensor faults in wearable time series'. The Garmin cohort data are not included (participant consent). LifeSnaps v4 is available at https://doi.org/10.5281/zenodo.7229547.",
+  "creators": [
+    {
+      "name": "Vo, Thanh Ha",
+      "affiliation": "University of Transport and Communications, Hanoi, Vietnam",
+      "orcid": "0000-0003-4023-260X"
+    },
+    {
+      "name": "Vo, Quang Vinh",
+      "affiliation": "Electric Power University, Hanoi, Vietnam"
+    },
+    {
+      "name": "Nguyen, Duy Trung",
+      "affiliation": "Electric Power University, Hanoi, Vietnam"
+    }
+  ],
+  "keywords": [
+    "wearable sensing",
+    "data quality",
+    "Monte Carlo dropout",
+    "attention",
+    "negative result",
+    "preregistration"
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.7229547",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
