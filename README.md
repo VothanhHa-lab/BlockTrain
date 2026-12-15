@@ -1,5 +1,8 @@
 # BlockTrain: uncertainty-gated attention for wearable data-quality detection — code and preregistration
 
+Archived version of this repository (release V1.2.0, Studies 1 to 5): https://doi.org/10.5281/zenodo.25231247
+
+
 Code, preregistration and per-seed results for the manuscript
 "A calibrated hybrid of deep learning and a flat-run rule for detecting unseen sensor faults in wearable time series"
 (Vo Thanh Ha, Vo Quang Vinh, Nguyen Duy Trung; submitted to *Physiological Measurement*).

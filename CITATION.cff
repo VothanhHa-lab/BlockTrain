@@ -15,6 +15,7 @@ authors:
   - family-names: Tran
     given-names: Ngoc Tu
     affiliation: "University of Transport and Communications, Hanoi, Vietnam"
+doi: "10.5281/zenodo.25231247"
 version: "1.2.0"
 date-released: "2026-12-15"
 license: MIT
