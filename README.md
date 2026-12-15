@@ -5,7 +5,7 @@ Archived version of this repository (release V1.2.0, Studies 1 to 5): https://do
 
 Code, preregistration and per-seed results for the manuscript
 "A calibrated hybrid of deep learning and a flat-run rule for detecting unseen sensor faults in wearable time series"
-(Vo Thanh Ha, Vo Quang Vinh, Nguyen Duy Trung; submitted to *Physiological Measurement*).
+(Vo Thanh Ha, Vo Quang Vinh, Nguyen Duy Trung, Tran Ngoc Tu; submitted to *Physiological Measurement*).
 
 ## Contents
 | File | Purpose |
