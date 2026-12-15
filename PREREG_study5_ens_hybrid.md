@@ -1,6 +1,6 @@
 # Preregistration — Study 5: calibrated flat-run rule combined with a deep ensemble
 
-**Status:** DRAFT. Not yet approved. `study5_ens_hybrid.py run` refuses to start until the corresponding author has approved this file and frozen it with `python3 study5_ens_hybrid.py freeze`, which writes its SHA-256 hash to `PREREG_study5_ens_hybrid.sha256`. After freezing, the run refuses to start if this file changes.
+**Status:** APPROVED by the corresponding author (Vo Thanh Ha) on 14 December 2026, before any Study 5 result was produced (only a 1-epoch smoke test had been run). Frozen with `python3 study5_ens_hybrid.py freeze`, which writes its SHA-256 hash to `PREREG_study5_ens_hybrid.sha256`. After freezing, the run refuses to start if this file changes.
 
 **Date of draft:** 14 December 2026
 **Data set:** LifeSnaps v4 (public, CC BY 4.0), converted with `lifesnaps_to_blocktrain.py` (unchanged).
