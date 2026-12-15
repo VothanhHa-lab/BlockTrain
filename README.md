@@ -19,6 +19,7 @@ Code, preregistration and per-seed results for the manuscript
 | `PREREG_hybrid_monitor.md`, `PREREG_hybrid_monitor.sha256` | Preregistration of Study 3 and its SHA-256 hash. |
 | `results/lifesnaps/hybrid_monitor/` | Study 3: `hybrid_decisions.txt`, `hybrid_per_seed.csv` and one `log.json` per seed. |
 | `results/lifesnaps/unseen_faults/` | Study 2: `unseen_decisions.txt` (preregistered decisions) and one `log.json` per seed (AUROC/AUPRC per fault and model). Per-window scores are not included because they carry participant codes. |
+| `study4_cv.py`, `PREREG_study4_cv.md`, `CHAY_STUDY4.command` | Study 4 (preregistration DRAFT, not yet approved or run): participant-level 6-fold cross-validation over all 71 participants, with a deep ensemble (ENS), a convolutional autoencoder (AE) and a revised flat-run rule that ignores runs of zeros (HYBRID_nz). `run` refuses to start until the preregistration is approved and frozen with `freeze`. |
 | `chay_so_sanh_R2024a.m`, `ve_so_sanh.py`, `*.command` | MATLAB comparison script, plotting script and macOS launchers. |
 
 ## Reproducing
@@ -32,7 +33,7 @@ BT_DATASET=lifesnaps python unseen_faults.py run && BT_DATASET=lifesnaps python 
 The preregistration also names a replication cohort of 13 Garmin users. That cohort was withdrawn from the article because ethics approval and documented consent were not available; its data and results are not part of this archive. The code still contains the Garmin options (default `BT_DATASET=garmin`) because it was used unchanged.
 
 ## Preregistration note
-The preregistration of Study 2 was written and hashed on 12 December 2026 before any run of that experiment, and approved by the corresponding author. It was recorded internally (hash-recorded), not on a public registry, not on a public registry; this archive makes the file and its hash public.
+The preregistration of Study 2 was written and hashed on 12 December 2026 before any run of that experiment, and approved by the corresponding author. It was recorded internally (hash-recorded), not on a public registry; this archive makes the file and its hash public.
 
 ## Licence
 Code: MIT licence (see LICENSE). LifeSnaps data remain under their original CC BY 4.0 licence.
