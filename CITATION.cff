@@ -12,6 +12,9 @@ authors:
   - family-names: Nguyen
     given-names: Duy Trung
     affiliation: "Electric Power University, Hanoi, Vietnam"
-version: "1.0.0"
-date-released: "2026-12-12"
+  - family-names: Tran
+    given-names: Ngoc Tu
+    affiliation: "University of Transport and Communications, Hanoi, Vietnam"
+version: "1.2.0"
+date-released: "2026-12-15"
 license: MIT
